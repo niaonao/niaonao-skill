@@ -1,0 +1,4 @@
+interface:
+  display_name: "技术团队管理器"
+  short_description: "跨平台创建、迁移和检查多智能体技术团队，按目标环境与用户规划分配岗位"
+  default_prompt: "使用 $tech-team-manager，按技能内置的 10 个岗位模板，在当前空间从零创建技术团队，根据本机可用资源和我确认的使用计划分配模型。"

@@ -1,0 +1,86 @@
+[
+  {
+    "app": "codex",
+    "model": "gpt-6.3-astra",
+    "pool": "codex",
+    "priority": "normal",
+    "roles": [
+      "product"
+    ],
+    "levels": [
+      "medium"
+    ],
+    "preferred": "medium"
+  },
+  {
+    "app": "antigravity",
+    "model": "gemini-4-neon",
+    "pool": "antigravity",
+    "priority": "normal",
+    "roles": [
+      "review",
+      "lead"
+    ],
+    "levels": [
+      "high"
+    ],
+    "preferred": "high"
+  },
+  {
+    "app": "codex",
+    "model": "gpt-6.2-sol",
+    "pool": "codex",
+    "priority": "normal",
+    "roles": [
+      "ui",
+      "senior"
+    ],
+    "levels": [
+      "high"
+    ],
+    "preferred": "high"
+  },
+  {
+    "app": "antigravity",
+    "model": "gemini-helium",
+    "pool": "antigravity",
+    "priority": "normal",
+    "roles": [
+      "parallel"
+    ],
+    "levels": [
+      "high"
+    ],
+    "preferred": "high"
+  },
+  {
+    "app": "dsh",
+    "model": "deepseek-flash",
+    "profileLabel": "deepseek-flash",
+    "pool": "deepseek-api",
+    "priority": "reserve",
+    "roles": [
+      "reserve"
+    ],
+    "levels": [
+      "max"
+    ],
+    "preferred": "max"
+  },
+  {
+    "app": "acp-opencode-local",
+    "model": "opencode-go/deepseek-v4.1-flash",
+    "version": "1214",
+    "pool": "go",
+    "priority": "normal",
+    "roles": [
+      "primary",
+      "qa",
+      "ops"
+    ],
+    "levels": [
+      "high"
+    ],
+    "preferred": "high"
+  }
+]
